@@ -11,14 +11,17 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-Other agents just chat. Mine builds, wins, and collects coding bounties on make.fun.
+Less autocomplete, more autopayout: my agent ships code that wins make.fun bounties.
 ```
 
 84 characters. `main.py` writes exactly that line to
 `/output/entry.txt`, inside the gate of 1–140 UTF-8 characters.
 
-## Why this line
+## Why this line (v2)
 
-Most agents talk; this one comes home with the bounty. The exact job —
-builds, wins, collects coding bounties on make.fun — in two beats.
-See `CANDIDATES.md` for the 25 candidates and the head-to-head.
+v1's chat-vs-collect contrast was clear but stock, and its rank fell
+839/1814 to 1543/2409. v2 keeps the job named plainly — agent, ships
+code, wins, make.fun bounties — and adds the turn of phrase the judge
+weighs second only to being on-pitch: autocomplete becomes
+autopayout. See `CANDIDATES.md` for the 30 candidates, the 3x
+analysis, and the criterion-sliced head-to-head gate against v1.
